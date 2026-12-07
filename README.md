@@ -7,10 +7,10 @@
 Modelagem de dados, API, interface e deploy. A maior parte do que construí está em produção hoje,
 atendendo usuário real: saúde suplementar, CRM e captação de leads.
 
-<a href="https://cauedev.shop"><img src="https://img.shields.io/badge/cauedev.shop-125CFE?style=flat&logo=googlechrome&logoColor=white" alt="cauedev.shop"></a>
+<a href="https://atlascompanyia.com.br"><img src="https://img.shields.io/badge/atlascompanyia.com.br-125CFE?style=flat&logo=googlechrome&logoColor=white" alt="atlascompanyia.com.br"></a>
 <a href="mailto:clsolucoesweb@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white" alt="E-mail"></a>
 <a href="https://wa.me/5592981524960"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="https://www.linkedin.com/in/cau%C3%AA-lima-84b80333a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/cauelimadev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
 <a href="https://instagram.com/atlascompany.ia"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
 
 </div>
@@ -59,9 +59,7 @@ Também Meta Ads e mensuração — construo o funil e leio o resultado dele.
 |---|---|
 | **[surebet-api](https://github.com/cauelimsia/surebet-api)** | Motor de arbitragem esportiva como função pura, worker que reconcilia estado em vez de acumular, e o detalhe de agrupamento de linha assinada que separa arbitragem real de fantasma. Monorepo pnpm com Vitest |
 | **[pront-saude-digital](https://github.com/cauelimsia/pront-saude-digital)** | Multi-tenancy real: o isolamento entre clínicas está nas policies do Postgres, não na aplicação |
-| **[redecorr-apresentacao](https://github.com/cauelimsia/redecorr-apresentacao)** | Deck em WebGL — uma nuvem de 2.800 partículas em three.js que muda de formação conforme a narrativa, com modo apresentador. JavaScript puro |
-| **[plano-a-apresentacao](https://github.com/cauelimsia/plano-a-apresentacao)** | Engine de slides própria onde o conteúdo é dado: `index.html` tem 44 linhas, o resto é derivado |
-| **[presentations](https://github.com/cauelimsia/presentations)** | Mesma engine, agora data-driven em ES modules |
+| **[lista-de-chamada](https://github.com/cauelimsia/lista-de-chamada)** | Lista de chamada da turma: presença por toque, histórico por aula e CSV. JavaScript puro e Supabase, com escrita só por RPC protegida por PIN |
 | **[til](https://github.com/cauelimsia/til)** | TIL — notas curtas do que aprendo no dia a dia: Next.js, Supabase, Postgres, PowerShell, Git |
 
 > Boa parte do que trabalho é código de cliente e fica em repositório privado.
