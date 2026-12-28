@@ -2,7 +2,7 @@
 
 **Do schema ao domínio no ar.** Modelagem de dados, API, interface e deploy. A maior parte do que construí está em produção hoje, atendendo usuário real: saúde suplementar, CRM e captação de leads.
 
-[Site](https://atlascompanyia.com.br) &nbsp; [WhatsApp](https://wa.me/5592981524960) &nbsp; [LinkedIn](https://www.linkedin.com/in/cauelimadev) &nbsp; [Instagram](https://instagram.com/atlascompany.ia) &nbsp; [E-mail](mailto:clsolucoesweb@gmail.com)
+[Site](https://atlascompanyia.com.br) &nbsp; [WhatsApp](https://wa.me/5592981524960) &nbsp; [LinkedIn](https://www.linkedin.com/in/cauelimadev) &nbsp; [Instagram](https://instagram.com/atlascompany.ia) &nbsp; [E&#8209;mail](mailto:clsolucoesweb@gmail.com)
 
 <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/faixa-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/faixa-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-escuro.svg"><img src="assets/faixa-claro.svg" width="100%" alt="Tecnologias: TypeScript, Next.js, React, Node.js, PostgreSQL, Supabase, Tailwind, three.js, Docker, Vercel e Linux"></picture>
 
