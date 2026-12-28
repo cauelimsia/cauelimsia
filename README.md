@@ -1,90 +1,38 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/abertura-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/abertura-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/abertura-escuro.svg"><img src="assets/abertura-claro.svg" width="100%" alt="Sites, sistemas e agentes de IA, no ar. Cauê Lima, desenvolvedor full-stack em Manaus"></picture>
 
-<img src="assets/banner.webp" width="900" alt="Cauê Lima — sites, sistemas e agentes de IA. Desenvolvedor full-stack, Manaus AM, disponível para remoto">
+**Do schema ao domínio no ar.** Modelagem de dados, API, interface e deploy. A maior parte do que construí está em produção hoje, atendendo usuário real: saúde suplementar, CRM e captação de leads.
 
-**Sites, sistemas e agentes de IA — do schema ao domínio no ar.**
+[Site](https://atlascompanyia.com.br) &nbsp; [WhatsApp](https://wa.me/5592981524960) &nbsp; [LinkedIn](https://www.linkedin.com/in/cauelimadev) &nbsp; [Instagram](https://instagram.com/atlascompany.ia) &nbsp; [E-mail](mailto:clsolucoesweb@gmail.com)
 
-Modelagem de dados, API, interface e deploy. A maior parte do que construí está em produção hoje,
-atendendo usuário real: saúde suplementar, CRM e captação de leads.
+<picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/faixa-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/faixa-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-escuro.svg"><img src="assets/faixa-claro.svg" width="100%" alt="Tecnologias: TypeScript, Next.js, React, Node.js, PostgreSQL, Supabase, Tailwind, three.js, Docker, Vercel e Linux"></picture>
 
-<a href="https://atlascompanyia.com.br"><img src="https://img.shields.io/badge/atlascompanyia.com.br-125CFE?style=flat&logo=googlechrome&logoColor=white" alt="atlascompanyia.com.br"></a>
-<a href="mailto:clsolucoesweb@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white" alt="E-mail"></a>
-<a href="https://wa.me/5592981524960"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="https://www.linkedin.com/in/cauelimadev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
-<a href="https://instagram.com/atlascompany.ia"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+ETL em Node sobre datasets públicos, modelagem e RPCs em Postgres, multi-tenancy com Row Level Security. Também Meta Ads e mensuração: construo o funil e leio o resultado dele.
 
-</div>
+## Em produção
 
----
+<a href="https://clodoaldo-moveis.vercel.app"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/vitrine-clodoaldo-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/vitrine-clodoaldo-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine-clodoaldo-escuro.svg"><img src="assets/vitrine-clodoaldo-claro.svg" width="49%" alt="Clodoaldo Móveis, loja de móveis rústicos em 6 idiomas"></picture></a>
+<a href="https://top-prime-rede.vercel.app"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/vitrine-rede-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/vitrine-rede-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine-rede-escuro.svg"><img src="assets/vitrine-rede-claro.svg" width="49%" alt="Rede Certa, rede hospitalar por plano de saúde"></picture></a>
+<a href="https://topprimeseguros.com.br"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/vitrine-topprime-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/vitrine-topprime-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine-topprime-escuro.svg"><img src="assets/vitrine-topprime-claro.svg" width="49%" alt="Top Prime Seguros, captação de leads com atribuição"></picture></a>
+<a href="https://dniamartech.com.br"><picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/vitrine-dnia-escuro-parado.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/vitrine-dnia-claro-parado.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/vitrine-dnia-escuro.svg"><img src="assets/vitrine-dnia-claro.svg" width="49%" alt="DNIA, sistemas sob medida com IA"></picture></a>
 
-## 🧱 Stack
+- **Clodoaldo Móveis**: site da marcenaria do Km 9 da Estrada de Balbina, em 6 idiomas e com blog. Next.js 16, React 19 e Supabase.
+- **Rede Certa**: ETL próprio sobre os dados abertos da ANS. Cerca de 40 milhões de vínculos viram uma base consultável de ~66 mil planos e ~33 mil hospitais. Next.js 16 e Postgres.
+- **Top Prime Seguros**: captação de leads com atribuição de ponta a ponta e conformidade com LGPD e Google Ads. Next.js e Supabase.
+- **DNIA**: site da empresa de sistemas sob medida, agentes de IA e automação, com cena 3D na abertura. Next.js 16, three.js e GSAP.
+- **[Cotador](https://top-prime-cotador.vercel.app)**: cotações de plano de saúde em PDF, com vários temas de marca. Acesso restrito. Next.js e Supabase.
 
-<div align="center">
+## Código aberto
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black" alt="React 19">
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/three.js-000000?style=flat&logo=threedotjs&logoColor=white" alt="three.js">
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Linux_VPS-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux VPS">
-
-</div>
-
-ETL em Node sobre datasets públicos, modelagem e RPCs em Postgres, multi-tenancy com Row Level Security.
-Também Meta Ads e mensuração — construo o funil e leio o resultado dele.
-
----
-
-## 🚀 Em produção
-
-| Produto | O que é | Stack | Código |
-|---|---|---|---|
-| [**Pront.**](https://pront-saude-digital.netlify.app) | SaaS multi-tenant de saúde digital: prontuário eletrônico, agenda e gestão de clínicas, com isolamento por clínica via Row Level Security | Next.js 14 · TypeScript · Supabase | [público](https://github.com/cauelimsia/pront-saude-digital) |
-| [**Rede Certa**](https://top-prime-rede.vercel.app) | Consulta de rede hospitalar por plano de saúde. ETL próprio sobre os dados abertos da ANS: ~40M de vínculos reduzidos a uma base consultável de ~66 mil planos e ~33 mil hospitais | Next.js 16 · Postgres · ETL em Node | privado |
-| [**Top Prime Seguros**](https://topprimeseguros.com.br) | Site de captação de leads com atribuição de ponta a ponta e conformidade LGPD/Google Ads | Next.js · Supabase | privado |
-| [**Cotador**](https://top-prime-cotador.vercel.app) | Gerador de cotações de plano de saúde em PDF, com múltiplos temas de marca | Next.js · Supabase | privado |
-| [**DNIA**](https://dnia-site.vercel.app) | Site de produto para agente de IA em WhatsApp, com animação em three.js e GSAP | Next.js 16 · three.js · GSAP | privado |
-
----
-
-## 📂 Repositórios públicos
-
-| Repo | O que tem de interessante |
+| Repositório | O que tem de interessante |
 |---|---|
 | **[surebet-api](https://github.com/cauelimsia/surebet-api)** | Motor de arbitragem esportiva como função pura, worker que reconcilia estado em vez de acumular, e o detalhe de agrupamento de linha assinada que separa arbitragem real de fantasma. Monorepo pnpm com Vitest |
-| **[pront-saude-digital](https://github.com/cauelimsia/pront-saude-digital)** | Multi-tenancy real: o isolamento entre clínicas está nas policies do Postgres, não na aplicação |
-| **[lista-de-chamada](https://github.com/cauelimsia/lista-de-chamada)** | Lista de chamada da turma: presença por toque, histórico por aula e CSV. JavaScript puro e Supabase, com escrita só por RPC protegida por PIN |
-| **[til](https://github.com/cauelimsia/til)** | TIL — notas curtas do que aprendo no dia a dia: Next.js, Supabase, Postgres, PowerShell, Git |
+| **[lista-de-chamada](https://github.com/cauelimsia/lista-de-chamada)** | Presença por toque, histórico por aula e CSV. JavaScript puro e Supabase, com escrita só por RPC protegida por PIN |
+| **[til](https://github.com/cauelimsia/til)** | Notas curtas do que aprendo no dia a dia: Next.js, Supabase, Postgres, PowerShell e Git |
 
-> Boa parte do que trabalho é código de cliente e fica em repositório privado.
-> Os links da tabela **Em produção** levam ao produto no ar, que é onde dá para ver o resultado.
+Também contribuí com o [lenis](https://github.com/darkroomengineering/lenis/pull/539): correção na documentação da propriedade `direction`.
 
----
+Boa parte do que faço é código de cliente e fica em repositório privado. As vitrines acima levam ao produto no ar.
 
-## 🌱 Open source
+## Atividade
 
-- [darkroomengineering/lenis#539](https://github.com/darkroomengineering/lenis/pull/539) — correção na documentação da propriedade `direction` do smooth scroll
-
----
-
-## 📈 Atividade
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/langs-dark.svg">
-  <img height="165" src="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/langs-light.svg" alt="Linguagens mais usadas">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/snake-dark.svg">
-  <img width="900" src="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/snake-light.svg" alt="Cobrinha percorrendo o gráfico de contribuições">
-</picture>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/cauelimsia/cauelimsia/output/snake-light.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"></picture>
